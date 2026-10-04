@@ -1,0 +1,9 @@
+.container { max-width: 900px; margin: 0 auto; padding: 24px; font-family: sans-serif; }
+.preview { display: block; max-width: 220px; margin: 12px 0; border-radius: 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { padding: 8px 14px; border: 1px solid #aaa; border-radius: 20px; background: white; cursor: pointer; }
+.chip.active { background: #1f6feb; color: white; border-color: #1f6feb; }
+.generate { margin-top: 20px; padding: 10px 24px; font-size: 16px; cursor: pointer; }
+.error { color: crimson; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; margin-top: 24px; }
+.grid img { width: 100%; border-radius: 8px; }
